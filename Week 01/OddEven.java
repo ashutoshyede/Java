@@ -1,8 +1,9 @@
+
 import java.util.Scanner;
 
 public class OddEven {
     public static void main(String[] args) {
-        Scanner sc = new Scanner(System.in);
+        Scanner sc = new Scanner(System.in);        // Input lrnr ke liye
 
         System.out.print("Enter a number: ");
         int n = sc.nextInt();
@@ -13,6 +14,6 @@ public class OddEven {
             System.out.println(n + " is Odd.");
         }
 
-        sc.close();
+        sc.close();         // close program
     }
 }
