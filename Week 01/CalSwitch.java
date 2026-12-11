@@ -1,4 +1,3 @@
-
 import java.util.Scanner;
 
 public class CalSwitch {
@@ -16,22 +15,22 @@ public class CalSwitch {
         switch (oop) {
 
             case '+':
-                System.out.println("Result = " + (a + b));
+                System.out.println("Addition = " + (a + b));
                 break;
 
             case '-':
-                System.out.println("Result = " + (a - b));
+                System.out.println("Subtraction = " + (a - b));
                 break;
 
             case '*':
-                System.out.println("Result = " + (a * b));
+                System.out.println("Multiplication = " + (a * b));
                 break;
 
             case '/':
                 if (b == 0) {
                     System.out.println("Cannot divide by zero!");
                 } else {
-                    System.out.println("Result = " + (a / b));
+                    System.out.println("Division = " + (a / b));
                 }
                 break;
 
